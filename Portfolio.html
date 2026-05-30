@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Orbitron:wght@400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sololeveling.css">
+</head>
+<body>
+
+  <div id="loader">
+
+    <video class="loader-video" autoplay muted loop>
+      <source src="videos/loader.mp4" type="video/mp4">
+    </video>
+
+    <div class="loader-overlay"></div>
+
+  </div>
+
+<!-- TOP NAV BAR -->
+<header class="top-nav">
+  <div class="nav-logo">PORTFOLIO</div>
+
+  <nav class="nav-menu">
+    <span class="nav-item" onclick="scrollToSection('home')">Home</span>
+    <span class="nav-item" onclick="scrollToSection('about')">About me</span>
+    <span class="nav-item" onclick="scrollToSection('services')">Services</span>
+    <span class="nav-item" onclick="scrollToSection('projects')">Projects</span>
+    <span class="nav-item" onclick="scrollToSection('contact')">Contact</span>
+  </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <h1>
+      Design with Purpose<br>
+      and Structure
+    </h1>
+
+    <p>
+      I create user‑focused digital designs that combine clean visuals
+      and functional systems to deliver effective experiences.
+    </p>
+
+    <div class="badge">● Available for Projects</div>
+
+    <div class="hero-buttons">
+      <button class="btn primary" onclick="scrollToSection('projects')">View My Work</button>
+      <button class="btn secondary" onclick="scrollToSection('contact')">Let’s Collaborate</button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="radar">
+  
+      <canvas id="energyCanvas"></canvas>
+  
+      <img src="images/data.png" class="radar-img" alt="Radar Chart">
+  
+      <span class="label top">Daily Quests</span>
+      <span class="label left">Growth</span>
+      <span class="label right">Discipline</span>
+  
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT ME -->
+<section class="showcase" id="about">
+
+  <div class="overlay"></div>
+
+  <div class="showcase-content">
+
+    <div class="showcase-text">
+      <p class="intro">Hi, There!</p>
+
+      <h1>
+        I’m <span class="highlight">Reynold Orzo</span>
+      </h1>
+
+      <h2 class="role">Graphic Designer</h2>
+
+      <p class="desc">
+        I’m an experienced Graphic Designer with 3+ years in the field,
+        collaborating with various companies and startups.
+      </p>
+
+      <!-- SOCIAL -->
+      <div class="socials">
+        <a href="https://www.facebook.com/reynold.orzo.1" target="_blank">
+          <img src="images/facebook.png" alt="Facebook"> 
+        </a>
+
+        <a href="https://www.instagram.com/qtreynold/" target="_blank">
+          <img src="images/instagram.png" alt="Instagram">
+        </a> 
+
+        <a href="https://github.com/reynold128" target="_blank">
+          <img src="images/github.png" alt="Github">
+        </a>
+      </div>
+
+      <!-- BUTTON -->
+      <button class="portfolio-btn">
+        <span class="text">View my portfolio</span>
+        <span class="icon">▶</span>
+      </button>      
+
+      <!-- STACK IMAGES -->
+      <div class="stack">
+        <img src="images/1.jpg" class="active">
+        <img src="images/2.jpg">
+        <img src="images/3.jpg">
+      </div>      
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="about-panel">
+
+  <div class="about-box" id="about-box">
+
+    <img src="images/box.png" class="panel-img">
+
+    <canvas class="thunder-canvas"></canvas>
+  
+    <div class="about-text">
+      <p>
+        I am an aspiring developer who enjoys <br>
+        building digital solutions.<br>
+        I focus on creating clean, functional, <br> 
+        and user-friendly designs.<br>
+        I am continuously improving my skills <br>
+        and learning new technologies.
+      </p>
+    </div>
+  </div>  
+</section>
+
+<section class="services-section">
+
+  <div class="services-left">
+    <h2 class="section-title">What I Do?</h2>
+
+    <div class="service-item">
+      <div class="icon-circle">
+        <img src="images/website.png">
+      </div>
+      <div>
+        <h3>Website Design</h3>
+        <p>
+          I design and build user-friendly websites that focus on clear structure,
+          visual consistency, and effective user experience.
+        </p>
+      </div>
+    </div>
+
+    <div class="service-item">
+      <div class="icon-circle">
+        <img src="images/graphic.png">
+      </div>
+      <div>
+        <h3>Graphic Design</h3>
+        <p>
+          I create visually appealing graphic designs that communicate ideas clearly
+          through layout, typography, and color usage.
+        </p>
+      </div>
+    </div>
+
+    <div class="service-item">
+      <div class="icon-circle">
+        <img src="images/prototype.png">
+      </div>
+      <div>
+        <h3>Prototype</h3>
+        <p>
+          I create prototypes that visually demonstrate design concepts,
+          layout structure, and user flow before final implementation.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="services-right">
+    <h2 class="section-title">Fun Facts</h2>
+
+    <div class="stats">
+      <div class="circle"><h2>3+</h2><p>Years of Experience</p></div>
+      <div class="circle"><h2>600</h2><p>Project Completed</p></div>
+      <div class="circle"><h2>50</h2><p>Industry Covered</p></div>
+      <div class="circle"><h2>300K</h2><p>Satisfied Followers</p></div>
+      <div class="circle"><h2>600K</h2><p>Happy Clients</p></div>
+      <div class="circle"><h2>65</h2><p>Won Awards</p></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Services1 -->
+<section class="services-cards" id="services">
+
+  <h1 class="main-title">Services I Provide</h1>
+  <p class="subtitle">
+    From concept development to visual execution, I create designs that
+    communicate ideas clearly through layout, color, and typography.
+  </p>
+
+  <div class="cards">
+
+    <!-- CARD 1 -->
+    <div class="card">
+      <img src="images/1.png" class="card-icon">
+      <h2>UI / UX Design</h2>
+      <p>
+        The design focuses on how users interact with the product,
+        ensuring it is intuitive, efficient, and enjoyable to use.
+      </p>
+
+      <div class="tags">
+        <span>UI Design</span>
+        <span>Figma</span>
+        <span>Prototyping</span>
+        <span>User Research</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+      <img src="images/2.png" class="card-icon">
+      <h2>Application Design</h2>
+      <p>
+        I design applications that focus on usability, clear interface layout,
+        and smooth interaction to create effective digital experiences.
+      </p>
+
+      <div class="tags">
+        <span>Wireframing</span>
+        <span>User Flow</span>
+        <span>Mobile App Design</span>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <img src="images/3.png" class="card-icon">
+      <h2>Website Design</h2>
+      <p>
+        It refers to understanding gained from research and evaluation
+        that helps improve design clarity and user experience.
+      </p>
+
+      <div class="tags">
+        <span>Navigation Structure</span>
+        <span>Usability</span>
+        <span>Responsive Design</span>
+        <span>Layout Design</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Services2 -->
+<section class="extra-services">
+
+  <div class="extra-cards">
+
+    <!-- CARD 1 -->
+    <div class="extra-card">
+      <img src="images/4.png" class="card-icon">
+      <h2>Layout Structure</h2>
+      <p>
+        It focuses on organizing content clearly through proper alignment
+        and spacing to ensure a clean, readable, and well-structured layout.
+      </p>
+
+      <div class="tags">
+        <span>Grid System</span>
+        <span>Alignment</span>
+        <span>Consistency</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="extra-card">
+      <img src="images/5.png" class="card-icon">
+      <h2>Logo Design</h2>
+      <p>
+        It focuses on creating a unique and memorable visual identity by
+        combining simplicity and consistency to represent a brand effectively.
+      </p>
+
+      <div class="tags">
+        <span>Typography</span>
+        <span>Symbol</span>
+        <span>Brand Identity</span>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="extra-card">
+      <img src="images/6.png" class="card-icon">
+      <h2>Slide Layout</h2>
+      <p>
+        It focuses on organizing slide content clearly to improve readability,
+        flow, and effective visual communication.
+      </p>
+
+      <div class="tags">
+        <span>Hierarchy</span>
+        <span>Alignment</span>
+        <span>Spacing</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BUTTON -->
+  <div class="view-btn">
+    <div class="portfolio-btn">
+      <span class="text">View All Services</span>
+      <span class="icon">▶</span>
+    </div>
+  </div>  
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="projects" id="projects">
+
+  <h2 class="projects-title">Featured Projects</h2>
+
+  <div class="projects-grid">
+
+    <!-- CARD 1 -->
+    <div class="project-card">
+      <img src="images/project1.png">
+
+      <div class="tag">
+        <span>UI/UX Design</span>
+        <span>App Design</span>
+        <span>Wireframe</span>
+      </div>
+
+      <h3>Beauty Product · Ecommerce Mobile App Solution</h3>
+
+      <div class="arrow">➤</div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="project-card">
+      <img src="images/project2.png">
+
+      <div class="tag">
+        <span>UI/UX Design</span>
+        <span>App Design</span>
+        <span>Wireframe</span>
+      </div>
+
+      <h3>Beauty Product · Ecommerce Mobile App Solution</h3>
+
+      <div class="arrow">➤</div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="project-card">
+      <img src="images/project3.png">
+
+      <div class="tag">
+        <span>UI/UX Design</span>
+        <span>App Design</span>
+        <span>Wireframe</span>
+      </div>
+
+      <h3>Coffee Shop App · Coffee Shop Ordering App Solution</h3>
+
+      <div class="arrow">➤</div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="project-card">
+      <img src="images/project4.png">
+
+      <div class="tag">
+        <span>UI/UX Design</span>
+        <span>App Design</span>
+        <span>Wireframe</span>
+      </div>
+
+      <h3>Coffee Shop Mobile App Landing Page Solution</h3>
+
+      <div class="arrow">➤</div>
+    </div>
+
+  </div>
+
+  <!-- BUTTON -->
+  <button class="vieww-btn">View All My Work ➤</button>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+  <div class="contact-container">
+
+    <div class="contact-left">
+      <h5>— Contact Us</h5>
+
+      <h1>
+        Let’s Talk for <span>Your</span><br>
+        <span>Next Projects</span>
+      </h1>
+
+      <p>
+        Let’s work together to bring your next project to life through
+        thoughtful and well-structured design.
+      </p>
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info">
+        <div><span>📞</span> (+63) 9606088675</div>
+        <div><span>✉️</span> reynold.orzo@gmail.com</div>
+        <div><span>💬</span> reynold.orzo</div>
+        <div><span>📍</span> Quilib Rosario, Batangas</div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      
+      <div class="bubble">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name<span>*</span></label>
+          <input type="text" placeholder="Enter Name">
+        </div>
+    
+        <div class="form-group">
+          <label>Email<span>*</span></label>
+          <input type="email" placeholder="Enter Email">
+        </div>
+      </div>
+    
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone<span>*</span></label>
+          <input type="text" placeholder="Enter Phone Number">
+        </div>
+    
+        <div class="form-group">
+          <label>Im Interested in<span>*</span></label>
+          <input type="text" placeholder="Select">
+        </div>
+      </div>
+    
+      <div class="form-row">
+        <div class="form-group">
+          <label>Budget Range<span>*</span></label>
+          <input type="text" placeholder="Select Range">
+        </div>
+    
+        <div class="form-group">
+          <label>Country<span>*</span></label>
+          <input type="text" placeholder="Select Country">
+        </div>
+      </div>
+    
+      <div class="form-group full">
+        <label>Your Message<span>*</span></label>
+        <textarea placeholder="Enter here..."></textarea>
+      </div>
+    
+      <button class="submit-btn">SUBMIT</button>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
